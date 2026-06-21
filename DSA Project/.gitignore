@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.suo
+
+# Visual Studio database/cache files
+*.VC.db
+*.VC.opendb
